@@ -13,6 +13,7 @@ import androidx.annotation.RequiresApi
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
 import androidx.compose.material3.MaterialExpressiveTheme
+import androidx.compose.material3.MotionScheme
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
@@ -46,7 +47,6 @@ import com.metrolist.shared.ui.theme.MetrolistShapes
 import com.metrolist.shared.ui.theme.ThemeColorExtractor
 import com.metrolist.shared.ui.theme.animateColorScheme
 import com.metrolist.shared.ui.theme.orIfIllegible
-import com.metrolist.shared.ui.theme.pureBlack
 import com.metrolist.shared.ui.theme.themeColorScheme
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
@@ -115,31 +115,31 @@ fun MetrolistTheme(
                 scheme
             }
         }
-
-    val colorScheme = darkColorScheme(
-    primary = Color(0xFF2A7BFF),
-    onPrimary = Color.White,
-    primaryContainer = Color(0xFF0B2F8F),
-    onPrimaryContainer = Color(0xFFD6E4FF),
-    secondary = Color(0xFF5CA0FF),
-    onSecondary = Color(0xFF021033),
-    secondaryContainer = Color(0xFF123C9C),
-    onSecondaryContainer = Color(0xFFD6E4FF),
-    tertiary = Color(0xFF8DB8FF),
-    background = Color(0xFF020611),
-    onBackground = Color.White,
-    surface = Color(0xFF020611),
-    onSurface = Color.White,
-    surfaceVariant = Color(0xFF0B1E54),
-    onSurfaceVariant = Color(0xFF9FB4E8),
-    surfaceContainerLowest = Color(0xFF010410),
-    surfaceContainerLow = Color(0xFF05102E),
-    surfaceContainer = Color(0xFF071A4A),
-    surfaceContainerHigh = Color(0xFF0B2260),
-    surfaceContainerHighest = Color(0xFF103080),
-    outline = Color(0xFF3D7BFF),
-    outlineVariant = Color(0xFF1B3A8C),
-)
+    val colorScheme =
+        darkColorScheme(
+            primary = Color(0xFF2A7BFF),
+            onPrimary = Color.White,
+            primaryContainer = Color(0xFF0B2F8F),
+            onPrimaryContainer = Color(0xFFD6E4FF),
+            secondary = Color(0xFF5CA0FF),
+            onSecondary = Color(0xFF021033),
+            secondaryContainer = Color(0xFF123C9C),
+            onSecondaryContainer = Color(0xFFD6E4FF),
+            tertiary = Color(0xFF8DB8FF),
+            background = Color(0xFF020611),
+            onBackground = Color.White,
+            surface = Color(0xFF020611),
+            onSurface = Color.White,
+            surfaceVariant = Color(0xFF0B1E54),
+            onSurfaceVariant = Color(0xFF9FB4E8),
+            surfaceContainerLowest = Color(0xFF010410),
+            surfaceContainerLow = Color(0xFF05102E),
+            surfaceContainer = Color(0xFF071A4A),
+            surfaceContainerHigh = Color(0xFF0B2260),
+            surfaceContainerHighest = Color(0xFF103080),
+            outline = Color(0xFF3D7BFF),
+            outlineVariant = Color(0xFF1B3A8C),
+        )
 
     val motionScheme = remember { MotionScheme.expressive() }
     val animatedColorScheme = animateColorScheme(colorScheme, motionScheme)
